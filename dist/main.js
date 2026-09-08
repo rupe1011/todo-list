@@ -116,7 +116,17 @@ eval("{\n\n/* istanbul ignore next  */\nfunction styleTagTransform(css, styleEle
   \**********************/
 (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _style_css__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./style.css */ \"./src/style.css\");\n\n\nconst content = document.getElementById(\"content\");\n\ncontent.textContent = \"ToDo App\";\n\n//# sourceURL=webpack://todo-list/./src/index.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _style_css__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./style.css */ \"./src/style.css\");\n/* harmony import */ var _todo_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./todo.js */ \"./src/todo.js\");\n\n\n\nconst content = document.getElementById(\"content\");\n\nconst todo = (0,_todo_js__WEBPACK_IMPORTED_MODULE_1__[\"default\"])(\n    \"Estudiar JavaScript\",\n    \"Repasar funciones\",\n    \"2026-09-01\",\n    \"high\"\n);\n\nconsole.log(todo);\n\ncontent.textContent = \"ToDo App\";\n\n//# sourceURL=webpack://todo-list/./src/index.js?\n}");
+
+/***/ },
+
+/***/ "./src/todo.js"
+/*!*********************!*\
+  !*** ./src/todo.js ***!
+  \*********************/
+(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
+
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\nfunction createToDo(title, description, dueDate, priority) {\n    return {\n        title: title,\n        description: description,\n        dueDate: dueDate,\n        priority: priority,\n        completed: false\n    };\n}\n\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (createToDo);\n\n//# sourceURL=webpack://todo-list/./src/todo.js?\n}");
 
 /***/ }
 
